@@ -1,0 +1,16 @@
+# Frontend node modules and build
+frontend/node_modules/
+frontend/dist/
+
+# Backend .NET build output
+backend/bin/
+backend/obj/
+
+# IDE stuff (optional but good)
+.vscode/
+*.user
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.dbs
